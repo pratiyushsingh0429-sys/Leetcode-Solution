@@ -16,9 +16,15 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
 <!---LeetCode Topics End-->

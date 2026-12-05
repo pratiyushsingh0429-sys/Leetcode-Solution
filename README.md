@@ -27,4 +27,12 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0191-number-of-1-bits/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->

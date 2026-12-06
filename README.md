@@ -7,11 +7,13 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
+| [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
+| [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,4 +39,9 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0191-number-of-1-bits/) | Easy |
+| [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 <!---LeetCode Topics End-->

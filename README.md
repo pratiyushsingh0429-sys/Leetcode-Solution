@@ -23,6 +23,7 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +31,7 @@ Java Code of Leetcode Solution
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,10 +76,12 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |

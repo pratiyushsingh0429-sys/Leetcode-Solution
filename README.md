@@ -7,6 +7,7 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
+| [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -14,6 +15,7 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
+| [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -45,6 +47,7 @@ Java Code of Leetcode Solution
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |

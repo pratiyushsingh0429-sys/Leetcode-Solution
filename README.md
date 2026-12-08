@@ -11,6 +11,7 @@ Java Code of Leetcode Solution
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -77,4 +78,8 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->

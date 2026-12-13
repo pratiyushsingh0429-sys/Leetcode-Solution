@@ -30,6 +30,7 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |

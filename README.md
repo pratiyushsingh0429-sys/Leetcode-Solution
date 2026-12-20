@@ -89,4 +89,8 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0172-factorial-trailing-zeroes](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 <!---LeetCode Topics End-->

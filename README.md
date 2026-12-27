@@ -12,12 +12,14 @@ Java Code of Leetcode Solution
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -56,6 +58,7 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,5 +101,6 @@ Java Code of Leetcode Solution
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->

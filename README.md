@@ -9,6 +9,7 @@ Java Code of Leetcode Solution
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
@@ -19,6 +20,7 @@ Java Code of Leetcode Solution
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -58,6 +60,7 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -103,4 +106,8 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3894-traffic-signal-color/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->

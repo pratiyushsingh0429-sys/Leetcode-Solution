@@ -8,6 +8,7 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1528-shuffle-string](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1528-shuffle-string/) | Easy |
@@ -19,6 +20,7 @@ Java Code of Leetcode Solution
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0217-contains-duplicate/) | Easy |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/3842-toggle-light-bulbs/) | Easy |

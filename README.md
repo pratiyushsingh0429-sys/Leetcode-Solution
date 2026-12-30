@@ -112,4 +112,16 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1609-even-odd-tree](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1609-even-odd-tree/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1609-even-odd-tree](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1609-even-odd-tree/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1609-even-odd-tree](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1609-even-odd-tree/) | Medium |
 <!---LeetCode Topics End-->

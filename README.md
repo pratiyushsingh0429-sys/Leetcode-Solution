@@ -124,4 +124,12 @@ Java Code of Leetcode Solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1609-even-odd-tree](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/1609-even-odd-tree/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/pratiyushsingh0429-sys/Leetcode-Solution/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
